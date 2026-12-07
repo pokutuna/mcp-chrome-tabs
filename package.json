@@ -42,8 +42,8 @@
   },
   "devDependencies": {
     "@modelcontextprotocol/client": "^2.4.0",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.10",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
     "playwright": "^1.54.1",
     "prettier": "^3.10.1",
     "tsx": "^4.23.15",
