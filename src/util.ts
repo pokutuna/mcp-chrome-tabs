@@ -14,6 +14,10 @@ export async function runDefuddleInWorker(
   url: string,
   timeoutMs: number
 ): Promise<string> {
+  // Defuddle returns empty content for empty input instead of throwing
+  if (html.trim() === "") {
+    throw new Error("The page has no HTML content");
+  }
   return new Promise((resolve, reject) => {
     const currentDir = dirname(fileURLToPath(import.meta.url));
     const workerPath = join(currentDir, "defuddle-worker.js");
