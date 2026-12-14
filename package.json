@@ -41,11 +41,11 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/client": "^2.5.0",
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "playwright": "^1.54.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
