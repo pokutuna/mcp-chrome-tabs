@@ -3,7 +3,7 @@
   "version": "0.9.1",
   "repository": {
     "type": "git",
-    "url": "https://github.com/pokutuna/mcp-chrome-tabs"
+    "url": "git+https://github.com/pokutuna/mcp-chrome-tabs.git"
   },
   "license": "MIT",
   "type": "module",
@@ -15,7 +15,7 @@
     "macos"
   ],
   "bin": {
-    "mcp-chrome-tabs": "./dist/cli.js"
+    "mcp-chrome-tabs": "dist/cli.js"
   },
   "files": [
     "dist/**/*",
